@@ -11,3 +11,9 @@ Volume normalised and faded in; otherwise unchanged.
 "Whisper" by PeriTune (2015) https://peritune.com/blog/2015/11/15/whisper/
 
 Opening sound effects: Sound Effect Lab (https://soundeffect-lab.info/).
+
+Own songs by mohdzzarul, made with Suno; converted to AAC only, audio otherwise unchanged:
+"X Opening" (Suno af66362b) -> x_opening.m4a
+"X Opening (alt)" (Suno f4a9fa51) -> x_opening_2.m4a
+"Bokura no Nichijou - Kehidupan Harian Kita" (Suno c5f9a2d0) -> bokura_no_nichijou.m4a
+"X Perfumery" (Suno d8e0ee5e) -> x_perfumery.m4a
